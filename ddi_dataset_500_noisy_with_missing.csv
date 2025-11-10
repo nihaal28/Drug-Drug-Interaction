@@ -1,0 +1,501 @@
+drug1_name,drug2_name,drug1_smiles,drug2_smiles,interaction
+Nicotine Derivative,Cyclohexanol,CN1CCCC1c2cccnc2,C1CCC(CC1)O,
+Caffeine,Phenylpropane,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,CC(C)Cc1ccccc1,0.0
+Cyclohexanol,Nicotine Derivative,C1CCC(CC1)O,CN1CCCC1c2cccnc2,1.0
+Salicylic Acid,Aniline Derivative,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,CN(C)c1ccc(cc1)C(=O)O,
+Ibuprofen,Amide Derivative,CC(C)Cc1ccc(cc1)C(C)C(=O)O,CC(C)c1ccc(cc1)C(C)C(=O)N,1.0
+Phenylpropane,Cyclohexanol,CC(C)Cc1ccccc1,C1CCC(CC1)O,1.0
+,Diphenhydramine,,CN(C)CCOC(c1ccccc1)c1ccccc1,0.0
+Carvacrol,Phenethyl Alcohol,CC(C)Cc1ccc(cc1C(C)C)O,c1ccccc1CCO,0.0
+Nicotine,Trifluoro Benzoic Acid,CN1CCC(=N)C1=O,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,
+,Trifluoro Benzoic Acid,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,1.0
+Phenol,,C1=CC=C(C=C1)O,CC(C)c1ccc(cc1)C(C)C,1.0
+Carvacrol,,CC(C)Cc1ccc(cc1C(C)C)O,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,0.0
+Aniline Derivative,Aspirin,CN(C)c1ccc(cc1)C(=O)O,,0.0
+Ibuprofen,Anthracene,,c1ccc2c(c1)ccc3c2cccc3,0.0
+,Carvacrol,CC(=O)Nc1ccc(O)cc1,,1.0
+Ibuprofen,Aspirin,CC(C)Cc1ccc(cc1)C(C)C(=O)O,O=C(O)c1ccccc1O,0.0
+,Aspirin,c1ccccc1CCO,O=C(O)c1ccccc1O,0.0
+Ibuprofen,Phenanthrene,CC(C)Cc1ccc(cc1)C(C)C(=O)O,c1ccc2c(c1)ccc3c2cccc3,1.0
+Salicylic Acid,Amide Derivative,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,,0.0
+Phenylpropane,Hydrocinnamic Acid,CC(C)Cc1ccccc1,O=C(O)CCc1ccccc1,1.0
+tert-Butyl Benzoate,Aspirin,,O=C(O)c1ccccc1O,1.0
+Nicotine Derivative,Aniline Derivative,CN1CCCC1c2cccnc2,,0.0
+Cyclohexanol,,C1CCC(CC1)O,c1ccc2c(c1)ccc3c2cccc3,0.0
+Trifluoro Benzoic Acid,Salicylic Acid,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,0.0
+,tert-Butyl Benzoate,,c1ccc(cc1)C(=O)OC(C)(C)C,
+Warfarin,Propranolol,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,CC(C)NCC(COc1ccccc1)O,1.0
+Benzoic Acid,Phenanthrene,C1=CC=C(C=C1)C(=O)O,c1ccc2c(c1)ccc3c2cccc3,0.0
+Salicylic Acid,Anthracene,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,c1ccc2c(c1)ccc3c2cccc3,1.0
+Aniline Derivative,,CN(C)c1ccc(cc1)C(=O)O,c1ccc2c(c1)ccc3c2cccc3,
+Hydrocinnamic Acid,Carvacrol,O=C(O)CCc1ccccc1,CC(C)Cc1ccc(cc1C(C)C)O,0.0
+Ibuprofen,Benzamide,CC(C)Cc1ccc(cc1)C(C)C(=O)O,c1ccc(cc1)NC(=O)c2ccccc2,0.0
+Phenethyl Alcohol,Hydrocinnamic Acid,c1ccccc1CCO,O=C(O)CCc1ccccc1,0.0
+Carvacrol,Celecoxib,,C1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,1.0
+Trifluoro Benzoic Acid,Phenethyl Alcohol,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,c1ccccc1CCO,0.0
+Salicylic Acid,Trifluoro Benzoic Acid,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,
+,Warfarin,,,0.0
+tert-Butyl Benzoate,Propranolol,c1ccc(cc1)C(=O)OC(C)(C)C,CC(C)NCC(COc1ccccc1)O,
+Caffeine,Phenanthrene,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,c1ccc2c(c1)ccc3c2cccc3,0.0
+Aspirin,Warfarin,,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,
+Propranolol,,CC(C)NCC(COc1ccccc1)O,C1=CC=C(C=C1)O,1.0
+Ibuprofen,tert-Butyl Benzoate,CC(C)Cc1ccc(cc1)C(C)C(=O)O,,0.0
+Cresol,,CC(C)(C)c1ccc(O)cc1,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,0.0
+Phenol,,C1=CC=C(C=C1)O,CC(C)C(=O)OC(C)(C)C,0.0
+Trifluoro Benzoic Acid,Cresol,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,,1.0
+tert-Butyl Ester,Anthracene,CC(C)C(=O)OC(C)(C)C,c1ccc2c(c1)ccc3c2cccc3,1.0
+Amide Derivative,Benzoic Acid,CC(C)c1ccc(cc1)C(C)C(=O)N,C1=CC=C(C=C1)C(=O)O,0.0
+Warfarin,Propranolol,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,,1.0
+Anthracene,Phenethyl Alcohol,c1ccc2c(c1)ccc3c2cccc3,c1ccccc1CCO,
+Phenethyl Alcohol,Aspirin,c1ccccc1CCO,O=C(O)c1ccccc1O,1.0
+Benzoic Acid,,C1=CC=C(C=C1)C(=O)O,CC(=O)Nc1ccc(O)cc1,0.0
+Nicotine Derivative,,CN1CCCC1c2cccnc2,c1ccccc1CCO,1.0
+Celecoxib,,C1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,CC(C)Cc1ccc(cc1C(C)C)O,1.0
+Limonene,Ibuprofen,CC(C)c1ccc(cc1)C(C)C,CC(C)Cc1ccc(cc1)C(C)C(=O)O,0.0
+tert-Butyl Ester,Limonene,CC(C)C(=O)OC(C)(C)C,CC(C)c1ccc(cc1)C(C)C,1.0
+Limonene,Salicylic Acid,CC(C)c1ccc(cc1)C(C)C,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,1.0
+tert-Butyl Benzoate,Nicotine Derivative,c1ccc(cc1)C(=O)OC(C)(C)C,CN1CCCC1c2cccnc2,0.0
+Cresol,tert-Butyl Ester,CC(C)(C)c1ccc(O)cc1,CC(C)C(=O)OC(C)(C)C,0.0
+Salicylic Acid,Paracetamol,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,CC(=O)Nc1ccc(O)cc1,
+Aniline Derivative,Diphenhydramine,CN(C)c1ccc(cc1)C(=O)O,,0.0
+tert-Butyl Ester,,CC(C)C(=O)OC(C)(C)C,,0.0
+Phenol,tert-Butyl Ester,C1=CC=C(C=C1)O,CC(C)C(=O)OC(C)(C)C,0.0
+Phenylpropane,Ibuprofen,CC(C)Cc1ccccc1,CC(C)Cc1ccc(cc1)C(C)C(=O)O,
+Benzamide,Paracetamol,c1ccc(cc1)NC(=O)c2ccccc2,,1.0
+Nicotine Derivative,Trifluoro Benzoic Acid,CN1CCCC1c2cccnc2,,1.0
+tert-Butyl Benzoate,,,CC(C)Cc1ccc(cc1C(C)C)O,
+Nicotine,Nicotine Derivative,CN1CCC(=N)C1=O,CN1CCCC1c2cccnc2,0.0
+Diphenhydramine,,,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,1.0
+Caffeine,Carvacrol,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,CC(C)Cc1ccc(cc1C(C)C)O,1.0
+Paracetamol,Diphenhydramine,CC(=O)Nc1ccc(O)cc1,CN(C)CCOC(c1ccccc1)c1ccccc1,0.0
+Anthracene,Aniline Derivative,c1ccc2c(c1)ccc3c2cccc3,CN(C)c1ccc(cc1)C(=O)O,1.0
+Celecoxib,Paracetamol,C1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,CC(=O)Nc1ccc(O)cc1,
+Benzamide,,c1ccc(cc1)NC(=O)c2ccccc2,c1ccccc1CCO,1.0
+Caffeine,Salicylic Acid,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,1.0
+tert-Butyl Benzoate,Aspirin,c1ccc(cc1)C(=O)OC(C)(C)C,,1.0
+Cresol,Phenethyl Alcohol,CC(C)(C)c1ccc(O)cc1,c1ccccc1CCO,1.0
+Amide Derivative,Nicotine Derivative,CC(C)c1ccc(cc1)C(C)C(=O)N,,1.0
+Hydrocinnamic Acid,Benzoic Acid,O=C(O)CCc1ccccc1,C1=CC=C(C=C1)C(=O)O,0.0
+Anthracene,Benzamide,,c1ccc(cc1)NC(=O)c2ccccc2,1.0
+Hydrocinnamic Acid,tert-Butyl Ester,O=C(O)CCc1ccccc1,,1.0
+Aspirin,Propranolol,,CC(C)NCC(COc1ccccc1)O,0.0
+Phenethyl Alcohol,Propranolol,,CC(C)NCC(COc1ccccc1)O,0.0
+Paracetamol,Amide Derivative,CC(=O)Nc1ccc(O)cc1,CC(C)c1ccc(cc1)C(C)C(=O)N,0.0
+,,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,CN1CCC(=N)C1=O,
+Nicotine,Hydrocinnamic Acid,CN1CCC(=N)C1=O,O=C(O)CCc1ccccc1,0.0
+,Paracetamol,CC(C)c1ccc(cc1)C(C)C(=O)N,CC(=O)Nc1ccc(O)cc1,1.0
+Paracetamol,tert-Butyl Ester,CC(=O)Nc1ccc(O)cc1,CC(C)C(=O)OC(C)(C)C,0.0
+,Nicotine Derivative,,CN1CCCC1c2cccnc2,1.0
+Cyclohexanol,,C1CCC(CC1)O,CN1CCC(=N)C1=O,
+Phenylpropane,Salicylic Acid,CC(C)Cc1ccccc1,,1.0
+Trifluoro Benzoic Acid,tert-Butyl Benzoate,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,c1ccc(cc1)C(=O)OC(C)(C)C,1.0
+tert-Butyl Benzoate,Benzoic Acid,c1ccc(cc1)C(=O)OC(C)(C)C,C1=CC=C(C=C1)C(=O)O,0.0
+Nicotine Derivative,Benzamide,CN1CCCC1c2cccnc2,c1ccc(cc1)NC(=O)c2ccccc2,1.0
+,Carvacrol,CC(C)NCC(COc1ccccc1)O,CC(C)Cc1ccc(cc1C(C)C)O,0.0
+Nicotine,Hydrocinnamic Acid,CN1CCC(=N)C1=O,O=C(O)CCc1ccccc1,0.0
+Limonene,,CC(C)c1ccc(cc1)C(C)C,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,1.0
+Benzoic Acid,Nicotine Derivative,C1=CC=C(C=C1)C(=O)O,,0.0
+Carvacrol,Amide Derivative,CC(C)Cc1ccc(cc1C(C)C)O,CC(C)c1ccc(cc1)C(C)C(=O)N,0.0
+,,CC(C)NCC(COc1ccccc1)O,C1=CC=C(C=C1)O,0.0
+Phenylpropane,Ibuprofen,CC(C)Cc1ccccc1,CC(C)Cc1ccc(cc1)C(C)C(=O)O,1.0
+,Hydrocinnamic Acid,CC(C)(C)c1ccc(O)cc1,O=C(O)CCc1ccccc1,0.0
+Salicylic Acid,Amide Derivative,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,CC(C)c1ccc(cc1)C(C)C(=O)N,0.0
+Phenol,,C1=CC=C(C=C1)O,c1ccc2c(c1)ccc3c2cccc3,1.0
+Caffeine,,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,CC(C)Cc1ccccc1,0.0
+tert-Butyl Ester,Anthracene,CC(C)C(=O)OC(C)(C)C,c1ccc2c(c1)ccc3c2cccc3,0.0
+Diphenhydramine,,CN(C)CCOC(c1ccccc1)c1ccccc1,O=C(O)CCc1ccccc1,
+Amide Derivative,Phenylpropane,,,0.0
+Propranolol,Benzamide,,c1ccc(cc1)NC(=O)c2ccccc2,1.0
+,Phenanthrene,,c1ccc2c(c1)ccc3c2cccc3,1.0
+,tert-Butyl Benzoate,c1ccccc1CCO,c1ccc(cc1)C(=O)OC(C)(C)C,
+Phenethyl Alcohol,,c1ccccc1CCO,CC(C)c1ccc(cc1)C(C)C,0.0
+,Phenol,C1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,C1=CC=C(C=C1)O,0.0
+Diphenhydramine,Ibuprofen,CN(C)CCOC(c1ccccc1)c1ccccc1,CC(C)Cc1ccc(cc1)C(C)C(=O)O,0.0
+Cyclohexanol,Isobutyric Anhydride,C1CCC(CC1)O,CC(=O)OC(=O)C(C)C,
+,Phenol,,C1=CC=C(C=C1)O,1.0
+Hydrocinnamic Acid,Benzamide,O=C(O)CCc1ccccc1,c1ccc(cc1)NC(=O)c2ccccc2,0.0
+Phenylpropane,Phenol,CC(C)Cc1ccccc1,C1=CC=C(C=C1)O,0.0
+Cresol,Phenethyl Alcohol,CC(C)(C)c1ccc(O)cc1,c1ccccc1CCO,0.0
+Isobutyric Anhydride,Paracetamol,CC(=O)OC(=O)C(C)C,CC(=O)Nc1ccc(O)cc1,1.0
+Diphenhydramine,Celecoxib,CN(C)CCOC(c1ccccc1)c1ccccc1,C1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,
+Nicotine,Propranolol,CN1CCC(=N)C1=O,,1.0
+Phenethyl Alcohol,Nicotine,c1ccccc1CCO,CN1CCC(=N)C1=O,1.0
+,Benzoic Acid,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,C1=CC=C(C=C1)C(=O)O,1.0
+Isobutyric Anhydride,Salicylic Acid,,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,0.0
+Phenol,Phenanthrene,C1=CC=C(C=C1)O,c1ccc2c(c1)ccc3c2cccc3,0.0
+Benzoic Acid,Cresol,C1=CC=C(C=C1)C(=O)O,CC(C)(C)c1ccc(O)cc1,0.0
+Benzoic Acid,Aspirin,C1=CC=C(C=C1)C(=O)O,O=C(O)c1ccccc1O,0.0
+Salicylic Acid,Caffeine,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,1.0
+,Paracetamol,,CC(=O)Nc1ccc(O)cc1,0.0
+Benzamide,Limonene,,CC(C)c1ccc(cc1)C(C)C,0.0
+Ibuprofen,,CC(C)Cc1ccc(cc1)C(C)C(=O)O,,0.0
+Trifluoro Benzoic Acid,Caffeine,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,0.0
+Phenylpropane,Warfarin,CC(C)Cc1ccccc1,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,
+Limonene,Amide Derivative,CC(C)c1ccc(cc1)C(C)C,CC(C)c1ccc(cc1)C(C)C(=O)N,1.0
+Paracetamol,Ibuprofen,CC(=O)Nc1ccc(O)cc1,CC(C)Cc1ccc(cc1)C(C)C(=O)O,1.0
+,Nicotine Derivative,CC(C)Cc1ccc(cc1C(C)C)O,CN1CCCC1c2cccnc2,1.0
+Celecoxib,,,O=C(O)c1ccccc1O,
+Salicylic Acid,Aspirin,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,,0.0
+,tert-Butyl Ester,CC(C)c1ccc(cc1)C(C)C(=O)N,CC(C)C(=O)OC(C)(C)C,0.0
+Nicotine,Benzoic Acid,CN1CCC(=N)C1=O,,0.0
+Phenethyl Alcohol,Cresol,c1ccccc1CCO,CC(C)(C)c1ccc(O)cc1,0.0
+,Phenethyl Alcohol,,c1ccccc1CCO,0.0
+tert-Butyl Benzoate,Trifluoro Benzoic Acid,c1ccc(cc1)C(=O)OC(C)(C)C,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,0.0
+Phenol,Limonene,C1=CC=C(C=C1)O,CC(C)c1ccc(cc1)C(C)C,0.0
+tert-Butyl Benzoate,Carvacrol,c1ccc(cc1)C(=O)OC(C)(C)C,,1.0
+tert-Butyl Ester,Phenethyl Alcohol,CC(C)C(=O)OC(C)(C)C,c1ccccc1CCO,0.0
+Phenylpropane,Paracetamol,,CC(=O)Nc1ccc(O)cc1,
+Phenanthrene,Limonene,c1ccc2c(c1)ccc3c2cccc3,CC(C)c1ccc(cc1)C(C)C,0.0
+Nicotine,,CN1CCC(=N)C1=O,O=C(O)CCc1ccccc1,1.0
+Hydrocinnamic Acid,,,CN1CCC(=N)C1=O,
+Hydrocinnamic Acid,,O=C(O)CCc1ccccc1,CC(=O)OC(=O)C(C)C,1.0
+Celecoxib,Isobutyric Anhydride,C1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,CC(=O)OC(=O)C(C)C,1.0
+Diphenhydramine,Propranolol,CN(C)CCOC(c1ccccc1)c1ccccc1,CC(C)NCC(COc1ccccc1)O,0.0
+Diphenhydramine,,CN(C)CCOC(c1ccccc1)c1ccccc1,CC(=O)Nc1ccc(O)cc1,1.0
+Phenol,Nicotine Derivative,,CN1CCCC1c2cccnc2,0.0
+Isobutyric Anhydride,Carvacrol,CC(=O)OC(=O)C(C)C,CC(C)Cc1ccc(cc1C(C)C)O,1.0
+Cyclohexanol,Aniline Derivative,C1CCC(CC1)O,CN(C)c1ccc(cc1)C(=O)O,1.0
+Cyclohexanol,,C1CCC(CC1)O,,0.0
+,Benzoic Acid,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,C1=CC=C(C=C1)C(=O)O,0.0
+Salicylic Acid,Hydrocinnamic Acid,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,O=C(O)CCc1ccccc1,1.0
+Salicylic Acid,Phenylpropane,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,CC(C)Cc1ccccc1,1.0
+Amide Derivative,Phenylpropane,,CC(C)Cc1ccccc1,0.0
+Amide Derivative,Cresol,CC(C)c1ccc(cc1)C(C)C(=O)N,CC(C)(C)c1ccc(O)cc1,
+,Caffeine,C1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,0.0
+Salicylic Acid,Nicotine,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,CN1CCC(=N)C1=O,0.0
+Phenol,Celecoxib,C1=CC=C(C=C1)O,C1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,0.0
+Anthracene,Ibuprofen,c1ccc2c(c1)ccc3c2cccc3,CC(C)Cc1ccc(cc1)C(C)C(=O)O,1.0
+tert-Butyl Ester,Benzamide,CC(C)C(=O)OC(C)(C)C,,
+Benzoic Acid,Aspirin,C1=CC=C(C=C1)C(=O)O,O=C(O)c1ccccc1O,1.0
+Cresol,Benzoic Acid,CC(C)(C)c1ccc(O)cc1,C1=CC=C(C=C1)C(=O)O,0.0
+,Anthracene,C1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,c1ccc2c(c1)ccc3c2cccc3,0.0
+Paracetamol,tert-Butyl Benzoate,CC(=O)Nc1ccc(O)cc1,c1ccc(cc1)C(=O)OC(C)(C)C,
+Celecoxib,Benzoic Acid,C1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,C1=CC=C(C=C1)C(=O)O,1.0
+,Aspirin,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,,0.0
+Isobutyric Anhydride,Carvacrol,,CC(C)Cc1ccc(cc1C(C)C)O,0.0
+Amide Derivative,Salicylic Acid,CC(C)c1ccc(cc1)C(C)C(=O)N,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,1.0
+Benzamide,Limonene,,CC(C)c1ccc(cc1)C(C)C,
+Benzoic Acid,Aspirin,C1=CC=C(C=C1)C(=O)O,O=C(O)c1ccccc1O,0.0
+Limonene,Propranolol,CC(C)c1ccc(cc1)C(C)C,CC(C)NCC(COc1ccccc1)O,0.0
+Isobutyric Anhydride,Salicylic Acid,CC(=O)OC(=O)C(C)C,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,1.0
+Nicotine,Trifluoro Benzoic Acid,,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,0.0
+Phenylpropane,Aspirin,CC(C)Cc1ccccc1,O=C(O)c1ccccc1O,1.0
+Benzoic Acid,Benzamide,C1=CC=C(C=C1)C(=O)O,c1ccc(cc1)NC(=O)c2ccccc2,0.0
+tert-Butyl Benzoate,,c1ccc(cc1)C(=O)OC(C)(C)C,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,1.0
+Salicylic Acid,Cyclohexanol,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,C1CCC(CC1)O,0.0
+Hydrocinnamic Acid,Phenol,O=C(O)CCc1ccccc1,C1=CC=C(C=C1)O,0.0
+Benzamide,,c1ccc(cc1)NC(=O)c2ccccc2,CC(=O)Nc1ccc(O)cc1,
+Aniline Derivative,Ibuprofen,CN(C)c1ccc(cc1)C(=O)O,CC(C)Cc1ccc(cc1)C(C)C(=O)O,1.0
+Carvacrol,Nicotine Derivative,CC(C)Cc1ccc(cc1C(C)C)O,CN1CCCC1c2cccnc2,0.0
+Celecoxib,Anthracene,C1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,c1ccc2c(c1)ccc3c2cccc3,
+Phenylpropane,Caffeine,CC(C)Cc1ccccc1,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,1.0
+Phenanthrene,Phenylpropane,c1ccc2c(c1)ccc3c2cccc3,CC(C)Cc1ccccc1,1.0
+Phenylpropane,Diphenhydramine,CC(C)Cc1ccccc1,CN(C)CCOC(c1ccccc1)c1ccccc1,0.0
+,Phenol,,C1=CC=C(C=C1)O,1.0
+Hydrocinnamic Acid,Phenethyl Alcohol,O=C(O)CCc1ccccc1,c1ccccc1CCO,0.0
+Paracetamol,Phenanthrene,CC(=O)Nc1ccc(O)cc1,c1ccc2c(c1)ccc3c2cccc3,1.0
+Hydrocinnamic Acid,Aspirin,O=C(O)CCc1ccccc1,O=C(O)c1ccccc1O,0.0
+Nicotine Derivative,Cresol,CN1CCCC1c2cccnc2,CC(C)(C)c1ccc(O)cc1,1.0
+Salicylic Acid,Amide Derivative,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,CC(C)c1ccc(cc1)C(C)C(=O)N,0.0
+Phenylpropane,Cresol,CC(C)Cc1ccccc1,CC(C)(C)c1ccc(O)cc1,1.0
+,Cresol,c1ccc(cc1)C(=O)OC(C)(C)C,CC(C)(C)c1ccc(O)cc1,1.0
+Aniline Derivative,Phenylpropane,CN(C)c1ccc(cc1)C(=O)O,CC(C)Cc1ccccc1,0.0
+Trifluoro Benzoic Acid,Caffeine,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,1.0
+,Phenol,CC(=O)OC(=O)C(C)C,C1=CC=C(C=C1)O,0.0
+Cyclohexanol,Nicotine,,CN1CCC(=N)C1=O,0.0
+Diphenhydramine,,CN(C)CCOC(c1ccccc1)c1ccccc1,,1.0
+Amide Derivative,Nicotine,CC(C)c1ccc(cc1)C(C)C(=O)N,CN1CCC(=N)C1=O,1.0
+tert-Butyl Benzoate,Amide Derivative,,CC(C)c1ccc(cc1)C(C)C(=O)N,0.0
+Phenylpropane,Isobutyric Anhydride,,CC(=O)OC(=O)C(C)C,1.0
+Warfarin,Phenylpropane,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,CC(C)Cc1ccccc1,1.0
+Caffeine,Celecoxib,,,1.0
+Caffeine,,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,,0.0
+,Cyclohexanol,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,C1CCC(CC1)O,
+,,CC(C)NCC(COc1ccccc1)O,CC(C)c1ccc(cc1)C(C)C,
+Celecoxib,Carvacrol,C1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,,1.0
+Hydrocinnamic Acid,,O=C(O)CCc1ccccc1,CN1CCCC1c2cccnc2,1.0
+Phenol,Paracetamol,C1=CC=C(C=C1)O,CC(=O)Nc1ccc(O)cc1,0.0
+Amide Derivative,Aniline Derivative,CC(C)c1ccc(cc1)C(C)C(=O)N,CN(C)c1ccc(cc1)C(=O)O,
+Celecoxib,Trifluoro Benzoic Acid,C1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,1.0
+,Phenethyl Alcohol,CC(C)Cc1ccc(cc1C(C)C)O,,
+Phenylpropane,Salicylic Acid,,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,0.0
+Celecoxib,Cresol,C1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,CC(C)(C)c1ccc(O)cc1,0.0
+Caffeine,,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,CC(C)C(=O)OC(C)(C)C,1.0
+tert-Butyl Ester,Benzoic Acid,CC(C)C(=O)OC(C)(C)C,,1.0
+,Phenylpropane,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,CC(C)Cc1ccccc1,
+Nicotine,Phenethyl Alcohol,CN1CCC(=N)C1=O,c1ccccc1CCO,
+tert-Butyl Benzoate,Isobutyric Anhydride,c1ccc(cc1)C(=O)OC(C)(C)C,,1.0
+tert-Butyl Benzoate,Isobutyric Anhydride,c1ccc(cc1)C(=O)OC(C)(C)C,CC(=O)OC(=O)C(C)C,1.0
+Anthracene,tert-Butyl Ester,c1ccc2c(c1)ccc3c2cccc3,CC(C)C(=O)OC(C)(C)C,0.0
+Phenylpropane,tert-Butyl Benzoate,CC(C)Cc1ccccc1,c1ccc(cc1)C(=O)OC(C)(C)C,1.0
+Nicotine,Phenanthrene,CN1CCC(=N)C1=O,c1ccc2c(c1)ccc3c2cccc3,
+Phenanthrene,Limonene,,CC(C)c1ccc(cc1)C(C)C,1.0
+Salicylic Acid,Cresol,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,CC(C)(C)c1ccc(O)cc1,0.0
+Phenanthrene,Nicotine,c1ccc2c(c1)ccc3c2cccc3,CN1CCC(=N)C1=O,0.0
+Hydrocinnamic Acid,Warfarin,O=C(O)CCc1ccccc1,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,0.0
+Limonene,Propranolol,CC(C)c1ccc(cc1)C(C)C,CC(C)NCC(COc1ccccc1)O,1.0
+Phenanthrene,Benzoic Acid,c1ccc2c(c1)ccc3c2cccc3,C1=CC=C(C=C1)C(=O)O,
+Paracetamol,Benzoic Acid,CC(=O)Nc1ccc(O)cc1,C1=CC=C(C=C1)C(=O)O,1.0
+Phenanthrene,Benzoic Acid,c1ccc2c(c1)ccc3c2cccc3,C1=CC=C(C=C1)C(=O)O,0.0
+Hydrocinnamic Acid,Aniline Derivative,O=C(O)CCc1ccccc1,CN(C)c1ccc(cc1)C(=O)O,1.0
+Phenylpropane,,CC(C)Cc1ccccc1,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,0.0
+Benzamide,Phenanthrene,c1ccc(cc1)NC(=O)c2ccccc2,c1ccc2c(c1)ccc3c2cccc3,0.0
+Hydrocinnamic Acid,Benzoic Acid,O=C(O)CCc1ccccc1,C1=CC=C(C=C1)C(=O)O,1.0
+tert-Butyl Ester,Carvacrol,CC(C)C(=O)OC(C)(C)C,CC(C)Cc1ccc(cc1C(C)C)O,1.0
+Ibuprofen,,CC(C)Cc1ccc(cc1)C(C)C(=O)O,CN1CCCC1c2cccnc2,0.0
+Trifluoro Benzoic Acid,Aspirin,,O=C(O)c1ccccc1O,0.0
+,,CC(=O)OC(=O)C(C)C,,0.0
+Phenol,Warfarin,C1=CC=C(C=C1)O,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,1.0
+Nicotine,Phenanthrene,CN1CCC(=N)C1=O,c1ccc2c(c1)ccc3c2cccc3,0.0
+Celecoxib,Benzoic Acid,,C1=CC=C(C=C1)C(=O)O,1.0
+Benzamide,Aspirin,c1ccc(cc1)NC(=O)c2ccccc2,O=C(O)c1ccccc1O,1.0
+Celecoxib,,C1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,CC(C)(C)c1ccc(O)cc1,0.0
+Propranolol,Warfarin,CC(C)NCC(COc1ccccc1)O,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,0.0
+Aniline Derivative,Aspirin,CN(C)c1ccc(cc1)C(=O)O,,0.0
+Amide Derivative,Phenanthrene,CC(C)c1ccc(cc1)C(C)C(=O)N,,1.0
+Ibuprofen,,CC(C)Cc1ccc(cc1)C(C)C(=O)O,,1.0
+Cresol,tert-Butyl Ester,CC(C)(C)c1ccc(O)cc1,CC(C)C(=O)OC(C)(C)C,0.0
+Nicotine Derivative,Anthracene,CN1CCCC1c2cccnc2,c1ccc2c(c1)ccc3c2cccc3,1.0
+Propranolol,Limonene,CC(C)NCC(COc1ccccc1)O,CC(C)c1ccc(cc1)C(C)C,1.0
+Carvacrol,Phenanthrene,,c1ccc2c(c1)ccc3c2cccc3,
+Phenanthrene,Benzoic Acid,c1ccc2c(c1)ccc3c2cccc3,C1=CC=C(C=C1)C(=O)O,
+,Aniline Derivative,c1ccc(cc1)C(=O)OC(C)(C)C,CN(C)c1ccc(cc1)C(=O)O,1.0
+Phenol,Propranolol,,CC(C)NCC(COc1ccccc1)O,0.0
+Phenol,Diphenhydramine,C1=CC=C(C=C1)O,CN(C)CCOC(c1ccccc1)c1ccccc1,1.0
+Propranolol,,CC(C)NCC(COc1ccccc1)O,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,1.0
+Propranolol,,CC(C)NCC(COc1ccccc1)O,c1ccc(cc1)C(=O)OC(C)(C)C,1.0
+Phenol,,,CC(C)Cc1ccc(cc1C(C)C)O,1.0
+Aniline Derivative,Phenylpropane,CN(C)c1ccc(cc1)C(=O)O,CC(C)Cc1ccccc1,0.0
+Ibuprofen,Benzoic Acid,,C1=CC=C(C=C1)C(=O)O,0.0
+,Phenethyl Alcohol,C1=CC=C(C=C1)O,c1ccccc1CCO,0.0
+Cresol,Ibuprofen,CC(C)(C)c1ccc(O)cc1,CC(C)Cc1ccc(cc1)C(C)C(=O)O,1.0
+Nicotine Derivative,Celecoxib,CN1CCCC1c2cccnc2,C1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,
+tert-Butyl Ester,,,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,1.0
+,,,CN1CCCC1c2cccnc2,1.0
+tert-Butyl Ester,Cyclohexanol,CC(C)C(=O)OC(C)(C)C,C1CCC(CC1)O,1.0
+Aspirin,Amide Derivative,O=C(O)c1ccccc1O,CC(C)c1ccc(cc1)C(C)C(=O)N,0.0
+,tert-Butyl Ester,c1ccc(cc1)NC(=O)c2ccccc2,CC(C)C(=O)OC(C)(C)C,0.0
+Phenethyl Alcohol,Trifluoro Benzoic Acid,c1ccccc1CCO,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,0.0
+Cyclohexanol,Phenylpropane,C1CCC(CC1)O,CC(C)Cc1ccccc1,0.0
+tert-Butyl Benzoate,Phenanthrene,c1ccc(cc1)C(=O)OC(C)(C)C,c1ccc2c(c1)ccc3c2cccc3,1.0
+,Limonene,CC(C)c1ccc(cc1)C(C)C(=O)N,CC(C)c1ccc(cc1)C(C)C,1.0
+Diphenhydramine,Cresol,CN(C)CCOC(c1ccccc1)c1ccccc1,CC(C)(C)c1ccc(O)cc1,1.0
+Anthracene,Warfarin,c1ccc2c(c1)ccc3c2cccc3,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,1.0
+,,CN(C)c1ccc(cc1)C(=O)O,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,0.0
+Trifluoro Benzoic Acid,Nicotine,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,CN1CCC(=N)C1=O,0.0
+Amide Derivative,tert-Butyl Ester,CC(C)c1ccc(cc1)C(C)C(=O)N,CC(C)C(=O)OC(C)(C)C,1.0
+Phenanthrene,Phenol,c1ccc2c(c1)ccc3c2cccc3,C1=CC=C(C=C1)O,0.0
+Benzamide,Aniline Derivative,c1ccc(cc1)NC(=O)c2ccccc2,CN(C)c1ccc(cc1)C(=O)O,1.0
+,,CC(C)c1ccc(cc1)C(C)C,,1.0
+Ibuprofen,Propranolol,,CC(C)NCC(COc1ccccc1)O,
+Trifluoro Benzoic Acid,Caffeine,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,0.0
+Paracetamol,,CC(=O)Nc1ccc(O)cc1,c1ccc2c(c1)ccc3c2cccc3,1.0
+Benzamide,Isobutyric Anhydride,,CC(=O)OC(=O)C(C)C,0.0
+Paracetamol,Amide Derivative,CC(=O)Nc1ccc(O)cc1,CC(C)c1ccc(cc1)C(C)C(=O)N,1.0
+tert-Butyl Benzoate,Warfarin,c1ccc(cc1)C(=O)OC(C)(C)C,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,1.0
+Warfarin,Isobutyric Anhydride,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,CC(=O)OC(=O)C(C)C,
+Propranolol,tert-Butyl Benzoate,CC(C)NCC(COc1ccccc1)O,c1ccc(cc1)C(=O)OC(C)(C)C,0.0
+Nicotine Derivative,Cresol,CN1CCCC1c2cccnc2,CC(C)(C)c1ccc(O)cc1,1.0
+Benzoic Acid,Ibuprofen,C1=CC=C(C=C1)C(=O)O,CC(C)Cc1ccc(cc1)C(C)C(=O)O,0.0
+tert-Butyl Benzoate,,c1ccc(cc1)C(=O)OC(C)(C)C,CC(C)c1ccc(cc1)C(C)C(=O)N,0.0
+Isobutyric Anhydride,Celecoxib,CC(=O)OC(=O)C(C)C,,0.0
+Isobutyric Anhydride,Benzamide,,c1ccc(cc1)NC(=O)c2ccccc2,
+tert-Butyl Ester,Trifluoro Benzoic Acid,CC(C)C(=O)OC(C)(C)C,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,1.0
+Phenol,Anthracene,C1=CC=C(C=C1)O,c1ccc2c(c1)ccc3c2cccc3,0.0
+tert-Butyl Ester,Carvacrol,CC(C)C(=O)OC(C)(C)C,CC(C)Cc1ccc(cc1C(C)C)O,1.0
+Warfarin,Cyclohexanol,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,C1CCC(CC1)O,0.0
+tert-Butyl Ester,Warfarin,,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,1.0
+Hydrocinnamic Acid,Trifluoro Benzoic Acid,O=C(O)CCc1ccccc1,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,0.0
+Warfarin,Paracetamol,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,CC(=O)Nc1ccc(O)cc1,0.0
+Warfarin,Phenanthrene,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,,
+Aspirin,Phenol,,C1=CC=C(C=C1)O,1.0
+,Phenylpropane,O=C(O)CCc1ccccc1,CC(C)Cc1ccccc1,0.0
+Trifluoro Benzoic Acid,,,c1ccc2c(c1)ccc3c2cccc3,1.0
+Caffeine,Phenethyl Alcohol,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,,0.0
+Celecoxib,,,C1=CC=C(C=C1)C(=O)O,0.0
+Aniline Derivative,Anthracene,CN(C)c1ccc(cc1)C(=O)O,c1ccc2c(c1)ccc3c2cccc3,1.0
+Phenethyl Alcohol,,,c1ccc(cc1)NC(=O)c2ccccc2,
+Paracetamol,Phenol,CC(=O)Nc1ccc(O)cc1,C1=CC=C(C=C1)O,1.0
+Ibuprofen,,CC(C)Cc1ccc(cc1)C(C)C(=O)O,c1ccc2c(c1)ccc3c2cccc3,0.0
+tert-Butyl Ester,Paracetamol,CC(C)C(=O)OC(C)(C)C,,1.0
+Cresol,Amide Derivative,CC(C)(C)c1ccc(O)cc1,CC(C)c1ccc(cc1)C(C)C(=O)N,0.0
+Diphenhydramine,Ibuprofen,CN(C)CCOC(c1ccccc1)c1ccccc1,CC(C)Cc1ccc(cc1)C(C)C(=O)O,1.0
+Benzoic Acid,Caffeine,C1=CC=C(C=C1)C(=O)O,,0.0
+Phenol,Phenanthrene,,c1ccc2c(c1)ccc3c2cccc3,0.0
+Phenylpropane,Isobutyric Anhydride,CC(C)Cc1ccccc1,CC(=O)OC(=O)C(C)C,1.0
+Phenol,Hydrocinnamic Acid,C1=CC=C(C=C1)O,,0.0
+Trifluoro Benzoic Acid,tert-Butyl Benzoate,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,,0.0
+Phenol,Warfarin,C1=CC=C(C=C1)O,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,0.0
+Ibuprofen,Aniline Derivative,CC(C)Cc1ccc(cc1)C(C)C(=O)O,,0.0
+Phenethyl Alcohol,Cyclohexanol,c1ccccc1CCO,,0.0
+tert-Butyl Benzoate,Hydrocinnamic Acid,c1ccc(cc1)C(=O)OC(C)(C)C,O=C(O)CCc1ccccc1,0.0
+Ibuprofen,Propranolol,CC(C)Cc1ccc(cc1)C(C)C(=O)O,CC(C)NCC(COc1ccccc1)O,1.0
+Phenethyl Alcohol,Celecoxib,,C1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,1.0
+Ibuprofen,Paracetamol,CC(C)Cc1ccc(cc1)C(C)C(=O)O,CC(=O)Nc1ccc(O)cc1,0.0
+Cyclohexanol,Benzamide,C1CCC(CC1)O,c1ccc(cc1)NC(=O)c2ccccc2,1.0
+,Phenylpropane,C1CCC(CC1)O,CC(C)Cc1ccccc1,
+Phenylpropane,Aniline Derivative,CC(C)Cc1ccccc1,CN(C)c1ccc(cc1)C(=O)O,1.0
+tert-Butyl Benzoate,,c1ccc(cc1)C(=O)OC(C)(C)C,CN(C)c1ccc(cc1)C(=O)O,
+,Warfarin,CC(C)NCC(COc1ccccc1)O,,1.0
+Amide Derivative,,CC(C)c1ccc(cc1)C(C)C(=O)N,O=C(O)c1ccccc1O,
+Amide Derivative,Propranolol,CC(C)c1ccc(cc1)C(C)C(=O)N,CC(C)NCC(COc1ccccc1)O,0.0
+Benzoic Acid,Phenethyl Alcohol,,c1ccccc1CCO,1.0
+,Aspirin,CN(C)c1ccc(cc1)C(=O)O,O=C(O)c1ccccc1O,
+Isobutyric Anhydride,Propranolol,CC(=O)OC(=O)C(C)C,CC(C)NCC(COc1ccccc1)O,1.0
+Phenylpropane,Caffeine,CC(C)Cc1ccccc1,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,0.0
+Anthracene,,c1ccc2c(c1)ccc3c2cccc3,CC(C)Cc1ccc(cc1)C(C)C(=O)O,1.0
+,,CC(=O)OC(=O)C(C)C,C1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,0.0
+tert-Butyl Benzoate,,c1ccc(cc1)C(=O)OC(C)(C)C,C1=CC=C(C=C1)C(=O)O,
+Salicylic Acid,Warfarin,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,1.0
+Phenylpropane,Hydrocinnamic Acid,CC(C)Cc1ccccc1,,
+Amide Derivative,Anthracene,,c1ccc2c(c1)ccc3c2cccc3,0.0
+Caffeine,,,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,
+Benzamide,Limonene,,CC(C)c1ccc(cc1)C(C)C,1.0
+Carvacrol,Limonene,CC(C)Cc1ccc(cc1C(C)C)O,,0.0
+,Cresol,CC(C)C(=O)OC(C)(C)C,CC(C)(C)c1ccc(O)cc1,1.0
+,,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,,0.0
+Nicotine,Aspirin,CN1CCC(=N)C1=O,O=C(O)c1ccccc1O,1.0
+tert-Butyl Benzoate,Hydrocinnamic Acid,c1ccc(cc1)C(=O)OC(C)(C)C,O=C(O)CCc1ccccc1,
+Paracetamol,,CC(=O)Nc1ccc(O)cc1,CC(C)c1ccc(cc1)C(C)C(=O)N,0.0
+Caffeine,,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,CC(C)Cc1ccccc1,1.0
+Phenol,Phenylpropane,C1=CC=C(C=C1)O,CC(C)Cc1ccccc1,1.0
+Paracetamol,Aniline Derivative,CC(=O)Nc1ccc(O)cc1,CN(C)c1ccc(cc1)C(=O)O,1.0
+Phenylpropane,Trifluoro Benzoic Acid,CC(C)Cc1ccccc1,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,1.0
+Warfarin,,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,O=C(O)c1ccccc1O,1.0
+Hydrocinnamic Acid,Trifluoro Benzoic Acid,O=C(O)CCc1ccccc1,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,1.0
+Propranolol,Limonene,CC(C)NCC(COc1ccccc1)O,CC(C)c1ccc(cc1)C(C)C,0.0
+Nicotine Derivative,Propranolol,CN1CCCC1c2cccnc2,CC(C)NCC(COc1ccccc1)O,0.0
+Paracetamol,Benzamide,CC(=O)Nc1ccc(O)cc1,c1ccc(cc1)NC(=O)c2ccccc2,1.0
+,Nicotine Derivative,C1CCC(CC1)O,CN1CCCC1c2cccnc2,0.0
+Isobutyric Anhydride,Phenanthrene,CC(=O)OC(=O)C(C)C,c1ccc2c(c1)ccc3c2cccc3,1.0
+,Limonene,c1ccc2c(c1)ccc3c2cccc3,CC(C)c1ccc(cc1)C(C)C,1.0
+Warfarin,Paracetamol,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,,1.0
+Benzoic Acid,Phenylpropane,C1=CC=C(C=C1)C(=O)O,,1.0
+Benzoic Acid,Amide Derivative,C1=CC=C(C=C1)C(=O)O,CC(C)c1ccc(cc1)C(C)C(=O)N,1.0
+Phenol,Benzamide,,,0.0
+Limonene,Amide Derivative,,CC(C)c1ccc(cc1)C(C)C(=O)N,0.0
+Warfarin,Propranolol,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,CC(C)NCC(COc1ccccc1)O,0.0
+Phenethyl Alcohol,Phenol,c1ccccc1CCO,,0.0
+Aspirin,Isobutyric Anhydride,O=C(O)c1ccccc1O,CC(=O)OC(=O)C(C)C,1.0
+tert-Butyl Ester,,CC(C)C(=O)OC(C)(C)C,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,1.0
+,Benzoic Acid,,C1=CC=C(C=C1)C(=O)O,1.0
+Isobutyric Anhydride,Propranolol,CC(=O)OC(=O)C(C)C,CC(C)NCC(COc1ccccc1)O,1.0
+Limonene,tert-Butyl Benzoate,CC(C)c1ccc(cc1)C(C)C,c1ccc(cc1)C(=O)OC(C)(C)C,
+tert-Butyl Benzoate,,c1ccc(cc1)C(=O)OC(C)(C)C,CN1CCC(=N)C1=O,
+,Salicylic Acid,CN1CCC(=N)C1=O,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,1.0
+Caffeine,Phenol,,C1=CC=C(C=C1)O,1.0
+Carvacrol,Phenethyl Alcohol,CC(C)Cc1ccc(cc1C(C)C)O,c1ccccc1CCO,1.0
+,Benzamide,c1ccccc1CCO,c1ccc(cc1)NC(=O)c2ccccc2,
+Hydrocinnamic Acid,Aniline Derivative,O=C(O)CCc1ccccc1,CN(C)c1ccc(cc1)C(=O)O,1.0
+,Diphenhydramine,CC(C)C(=O)OC(C)(C)C,CN(C)CCOC(c1ccccc1)c1ccccc1,1.0
+Anthracene,Paracetamol,c1ccc2c(c1)ccc3c2cccc3,CC(=O)Nc1ccc(O)cc1,1.0
+Amide Derivative,Nicotine,CC(C)c1ccc(cc1)C(C)C(=O)N,,1.0
+tert-Butyl Benzoate,tert-Butyl Ester,,CC(C)C(=O)OC(C)(C)C,0.0
+Phenanthrene,Caffeine,c1ccc2c(c1)ccc3c2cccc3,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,1.0
+Aniline Derivative,tert-Butyl Ester,,CC(C)C(=O)OC(C)(C)C,1.0
+Benzoic Acid,Trifluoro Benzoic Acid,C1=CC=C(C=C1)C(=O)O,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,0.0
+Phenylpropane,Aniline Derivative,CC(C)Cc1ccccc1,CN(C)c1ccc(cc1)C(=O)O,0.0
+Phenylpropane,Aniline Derivative,CC(C)Cc1ccccc1,CN(C)c1ccc(cc1)C(=O)O,1.0
+Aniline Derivative,Nicotine,CN(C)c1ccc(cc1)C(=O)O,CN1CCC(=N)C1=O,0.0
+Diphenhydramine,Ibuprofen,CN(C)CCOC(c1ccccc1)c1ccccc1,CC(C)Cc1ccc(cc1)C(C)C(=O)O,0.0
+,Paracetamol,CC(C)Cc1ccc(cc1)C(C)C(=O)O,CC(=O)Nc1ccc(O)cc1,1.0
+Phenanthrene,tert-Butyl Benzoate,c1ccc2c(c1)ccc3c2cccc3,c1ccc(cc1)C(=O)OC(C)(C)C,0.0
+Hydrocinnamic Acid,Limonene,O=C(O)CCc1ccccc1,,0.0
+Benzoic Acid,Amide Derivative,C1=CC=C(C=C1)C(=O)O,CC(C)c1ccc(cc1)C(C)C(=O)N,
+Propranolol,Caffeine,CC(C)NCC(COc1ccccc1)O,,1.0
+,Amide Derivative,CC(C)c1ccc(cc1)C(C)C,CC(C)c1ccc(cc1)C(C)C(=O)N,0.0
+Benzoic Acid,Carvacrol,,,1.0
+Caffeine,Anthracene,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,c1ccc2c(c1)ccc3c2cccc3,1.0
+Cyclohexanol,Paracetamol,C1CCC(CC1)O,CC(=O)Nc1ccc(O)cc1,0.0
+Phenol,Cresol,C1=CC=C(C=C1)O,CC(C)(C)c1ccc(O)cc1,1.0
+Salicylic Acid,Hydrocinnamic Acid,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,O=C(O)CCc1ccccc1,
+,Celecoxib,CC(=O)OC(=O)C(C)C,C1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,0.0
+Ibuprofen,Limonene,CC(C)Cc1ccc(cc1)C(C)C(=O)O,CC(C)c1ccc(cc1)C(C)C,0.0
+Warfarin,Amide Derivative,,CC(C)c1ccc(cc1)C(C)C(=O)N,0.0
+Aniline Derivative,Benzoic Acid,CN(C)c1ccc(cc1)C(=O)O,C1=CC=C(C=C1)C(=O)O,1.0
+Nicotine Derivative,,CN1CCCC1c2cccnc2,c1ccc(cc1)NC(=O)c2ccccc2,1.0
+Aspirin,Phenanthrene,O=C(O)c1ccccc1O,c1ccc2c(c1)ccc3c2cccc3,1.0
+,Paracetamol,CC(C)C(=O)OC(C)(C)C,,0.0
+Aniline Derivative,Warfarin,CN(C)c1ccc(cc1)C(=O)O,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,1.0
+Phenethyl Alcohol,Paracetamol,,CC(=O)Nc1ccc(O)cc1,0.0
+Amide Derivative,Aspirin,,O=C(O)c1ccccc1O,
+Celecoxib,Cyclohexanol,C1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,C1CCC(CC1)O,0.0
+Diphenhydramine,tert-Butyl Ester,CN(C)CCOC(c1ccccc1)c1ccccc1,CC(C)C(=O)OC(C)(C)C,0.0
+Salicylic Acid,,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,C1=CC=C(C=C1)C(=O)O,
+Aspirin,,,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,1.0
+Paracetamol,,CC(=O)Nc1ccc(O)cc1,CC(C)(C)c1ccc(O)cc1,0.0
+Aniline Derivative,Limonene,CN(C)c1ccc(cc1)C(=O)O,CC(C)c1ccc(cc1)C(C)C,
+,Salicylic Acid,,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,1.0
+,Phenylpropane,CN(C)CCOC(c1ccccc1)c1ccccc1,CC(C)Cc1ccccc1,
+Aniline Derivative,Diphenhydramine,CN(C)c1ccc(cc1)C(=O)O,CN(C)CCOC(c1ccccc1)c1ccccc1,0.0
+Aniline Derivative,Phenylpropane,,CC(C)Cc1ccccc1,1.0
+Aniline Derivative,,CN(C)c1ccc(cc1)C(=O)O,CC(C)NCC(COc1ccccc1)O,1.0
+Hydrocinnamic Acid,Aniline Derivative,O=C(O)CCc1ccccc1,CN(C)c1ccc(cc1)C(=O)O,1.0
+Benzoic Acid,Phenylpropane,C1=CC=C(C=C1)C(=O)O,CC(C)Cc1ccccc1,1.0
+Benzamide,Cresol,c1ccc(cc1)NC(=O)c2ccccc2,CC(C)(C)c1ccc(O)cc1,0.0
+Nicotine,Cresol,CN1CCC(=N)C1=O,CC(C)(C)c1ccc(O)cc1,0.0
+Trifluoro Benzoic Acid,Benzamide,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,c1ccc(cc1)NC(=O)c2ccccc2,1.0
+Anthracene,Diphenhydramine,c1ccc2c(c1)ccc3c2cccc3,CN(C)CCOC(c1ccccc1)c1ccccc1,0.0
+Celecoxib,Phenylpropane,C1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,CC(C)Cc1ccccc1,1.0
+Aniline Derivative,,CN(C)c1ccc(cc1)C(=O)O,c1ccc(cc1)C(=O)OC(C)(C)C,
+,Warfarin,CC(=O)OC(=O)C(C)C,,
+,Paracetamol,C1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,,0.0
+Nicotine Derivative,Phenethyl Alcohol,CN1CCCC1c2cccnc2,c1ccccc1CCO,1.0
+Diphenhydramine,Hydrocinnamic Acid,CN(C)CCOC(c1ccccc1)c1ccccc1,O=C(O)CCc1ccccc1,1.0
+Trifluoro Benzoic Acid,Carvacrol,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,CC(C)Cc1ccc(cc1C(C)C)O,0.0
+Isobutyric Anhydride,Diphenhydramine,CC(=O)OC(=O)C(C)C,CN(C)CCOC(c1ccccc1)c1ccccc1,1.0
+Phenol,tert-Butyl Ester,C1=CC=C(C=C1)O,CC(C)C(=O)OC(C)(C)C,1.0
+,Celecoxib,CC(C)Cc1ccccc1,C1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,0.0
+,Phenanthrene,,c1ccc2c(c1)ccc3c2cccc3,0.0
+tert-Butyl Benzoate,Caffeine,c1ccc(cc1)C(=O)OC(C)(C)C,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,0.0
+,Cyclohexanol,,C1CCC(CC1)O,1.0
+Limonene,Celecoxib,CC(C)c1ccc(cc1)C(C)C,C1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,
+Amide Derivative,Caffeine,CC(C)c1ccc(cc1)C(C)C(=O)N,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,0.0
+Paracetamol,,CC(=O)Nc1ccc(O)cc1,CC(=O)OC(=O)C(C)C,1.0
+Phenylpropane,Paracetamol,CC(C)Cc1ccccc1,CC(=O)Nc1ccc(O)cc1,1.0
+,,c1ccccc1CCO,CC(C)Cc1ccccc1,0.0
+Carvacrol,Anthracene,CC(C)Cc1ccc(cc1C(C)C)O,,0.0
+Warfarin,Phenol,,C1=CC=C(C=C1)O,1.0
+Phenol,Phenanthrene,C1=CC=C(C=C1)O,c1ccc2c(c1)ccc3c2cccc3,1.0
+Isobutyric Anhydride,,CC(=O)OC(=O)C(C)C,c1ccc2c(c1)ccc3c2cccc3,1.0
+,tert-Butyl Benzoate,CC(C)c1ccc(cc1)C(C)C(=O)N,c1ccc(cc1)C(=O)OC(C)(C)C,
+Carvacrol,Propranolol,CC(C)Cc1ccc(cc1C(C)C)O,CC(C)NCC(COc1ccccc1)O,0.0
+Propranolol,Carvacrol,CC(C)NCC(COc1ccccc1)O,CC(C)Cc1ccc(cc1C(C)C)O,0.0
+,Nicotine,CN1CCCC1c2cccnc2,,1.0
+Salicylic Acid,Phenethyl Alcohol,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,,0.0
+Benzamide,Benzoic Acid,c1ccc(cc1)NC(=O)c2ccccc2,C1=CC=C(C=C1)C(=O)O,0.0
+Phenethyl Alcohol,Phenol,,C1=CC=C(C=C1)O,
+Phenol,Phenethyl Alcohol,C1=CC=C(C=C1)O,c1ccccc1CCO,1.0
+Ibuprofen,Phenylpropane,CC(C)Cc1ccc(cc1)C(C)C(=O)O,CC(C)Cc1ccccc1,
+,,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,CN(C)c1ccc(cc1)C(=O)O,0.0
+,Aspirin,CC(=O)Nc1ccc(O)cc1,O=C(O)c1ccccc1O,1.0
+tert-Butyl Benzoate,Phenethyl Alcohol,c1ccc(cc1)C(=O)OC(C)(C)C,c1ccccc1CCO,0.0
+Benzamide,Celecoxib,,C1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,1.0
+Cyclohexanol,Celecoxib,C1CCC(CC1)O,C1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,
+Aniline Derivative,Warfarin,CN(C)c1ccc(cc1)C(=O)O,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,
+Trifluoro Benzoic Acid,Phenol,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,C1=CC=C(C=C1)O,0.0
+Phenylpropane,Salicylic Acid,CC(C)Cc1ccccc1,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,1.0
+,Benzoic Acid,,C1=CC=C(C=C1)C(=O)O,0.0
+Celecoxib,Carvacrol,,CC(C)Cc1ccc(cc1C(C)C)O,1.0
+Carvacrol,Phenol,CC(C)Cc1ccc(cc1C(C)C)O,C1=CC=C(C=C1)O,1.0
+Phenol,Aniline Derivative,C1=CC=C(C=C1)O,CN(C)c1ccc(cc1)C(=O)O,0.0
+,,CC(C)Cc1ccc(cc1)C(C)C(=O)O,,0.0
+,Phenethyl Alcohol,,,0.0
+,,CC(C)c1ccc(cc1)C(C)C,CC(C)Cc1ccc(cc1)C(C)C(=O)O,1.0
+Benzoic Acid,,C1=CC=C(C=C1)C(=O)O,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,1.0
+tert-Butyl Benzoate,Phenylpropane,c1ccc(cc1)C(=O)OC(C)(C)C,CC(C)Cc1ccccc1,0.0
+Carvacrol,Nicotine Derivative,CC(C)Cc1ccc(cc1C(C)C)O,CN1CCCC1c2cccnc2,0.0
+Cyclohexanol,tert-Butyl Benzoate,C1CCC(CC1)O,,1.0
+Phenanthrene,Isobutyric Anhydride,c1ccc2c(c1)ccc3c2cccc3,CC(=O)OC(=O)C(C)C,0.0
+Diphenhydramine,Benzoic Acid,CN(C)CCOC(c1ccccc1)c1ccccc1,C1=CC=C(C=C1)C(=O)O,1.0
+Anthracene,Trifluoro Benzoic Acid,c1ccc2c(c1)ccc3c2cccc3,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,0.0
+,Salicylic Acid,C1=CC=C(C=C1)O,C1=CC=C(C=C1)C2=C(C(=O)OC2)O,1.0
+Paracetamol,Trifluoro Benzoic Acid,CC(=O)Nc1ccc(O)cc1,O=C(O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F,1.0
+Hydrocinnamic Acid,Nicotine,,CN1CCC(=N)C1=O,1.0
+Warfarin,,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,C1=CC=C(C=C1)O,1.0
+,Cyclohexanol,c1ccc(cc1)C(=O)OC(C)(C)C,C1CCC(CC1)O,0.0
+Cresol,Cyclohexanol,CC(C)(C)c1ccc(O)cc1,C1CCC(CC1)O,0.0
+Aspirin,Hydrocinnamic Acid,O=C(O)c1ccccc1O,O=C(O)CCc1ccccc1,1.0
+tert-Butyl Ester,Aspirin,CC(C)C(=O)OC(C)(C)C,,0.0
+Isobutyric Anhydride,Benzoic Acid,,C1=CC=C(C=C1)C(=O)O,1.0
+Phenanthrene,Warfarin,c1ccc2c(c1)ccc3c2cccc3,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,1.0
